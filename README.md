@@ -2,7 +2,7 @@
 
 A staff desktop application for a retail store, built in C# with Windows Forms and a SQL Server database. Cashiers register customers and process purchases; managers and admins follow inventory and sales.
 
-![Retail Shopping System](screenshot.png)
+![Retail Shopping System](screenshot1.png)
 
 ## Features
 
